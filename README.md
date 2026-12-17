@@ -1,6 +1,4 @@
-[![main](https://github.com/flowerinthenight/kubepfm/actions/workflows/main.yml/badge.svg)](https://github.com/flowerinthenight/kubepfm/actions/workflows/main.yml)
-
-(This repo is mirrored to [https://codeberg.org/flowerinthenight/kubepfm](https://codeberg.org/flowerinthenight/kubepfm)).
+[![default](https://github.com/flowerinthenight/kubepfm/actions/workflows/default.yml/badge.svg)](https://github.com/flowerinthenight/kubepfm/actions/workflows/default.yml)
 
 ## Overview
 
